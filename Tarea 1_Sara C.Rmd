@@ -11,7 +11,7 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Introducción
 Este reporte analiza la base de datos Iris.
-El dataset contiene un total de `nrow` observaciones.
+El dataset contiene un total de `r nrow(iris)` observaciones.
 
 ```{r}
 nrow(iris)
