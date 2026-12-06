@@ -1,0 +1,25 @@
+---
+title: "Tarea 1"
+author: "Sara Coronel Rosales"
+date: "2026-08-20"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Introducción
+Este reporte analiza la base de datos Iris.
+El dataset contiene un total de `nrow` observaciones.
+
+```{r}
+nrow(iris)
+summary(iris)
+```
+
+## Gráfico de las medidas
+
+```{r, echo=FALSE}
+boxplot(iris$Sepal.Length, main="Longitud del Sepalo") 
+```
